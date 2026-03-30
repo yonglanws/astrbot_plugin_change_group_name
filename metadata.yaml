@@ -1,0 +1,6 @@
+name: astrbot_plugin_change_group_name
+display_name: 自动修改群名称
+desc: 白名单群聊自动修改群名称插件，检测消息中的5位数字并自动添加到群名称开头
+version: v1.0.0
+author: 慵懒午睡
+repo: https://github.com/yonglanws/astrbot_plugin_change_group_name

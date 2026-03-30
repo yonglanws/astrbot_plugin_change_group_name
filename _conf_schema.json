@@ -1,0 +1,26 @@
+{
+  "admin_ids": {
+    "description": "管理员ID列表",
+    "type": "list",
+    "hint": "只有此列表中的用户ID才能使用所有功能。填写用户的QQ号或其他平台用户ID，多个ID用逗号分隔。",
+    "default": []
+  },
+  "whitelist_groups": {
+    "description": "白名单群聊列表",
+    "type": "list",
+    "hint": "只有在此列表中的群聊才会启用自动修改群名称功能。填写群号，多个群号用逗号分隔。",
+    "default": []
+  },
+  "prevent_duplicate": {
+    "description": "防止重复修改",
+    "type": "bool",
+    "hint": "开启后如果群名称已经以相同ID开头，则不会重复修改",
+    "default": true
+  },
+  "log_enabled": {
+    "description": "启用日志记录",
+    "type": "bool",
+    "hint": "开启后会记录所有修改操作到日志文件",
+    "default": true
+  }
+}
